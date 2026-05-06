@@ -24,7 +24,7 @@ One of the most complex parts of this lab, implementing:
 
 ### ⚙️ Logic-Driven Challenges
 - Problems that require multi-stage thinking.
-- Building custom utility libraries (`clsString`, `clsDate`) to solve complex scenarios without relying on external frameworks.
+- Building custom utility libraries to solve complex scenarios without relying on external frameworks.
 
 ## 🏗️ Architectural Thinking
 Each solution is designed with a "Modular Mindset":
